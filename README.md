@@ -1,0 +1,2 @@
+# NicoNextBots
+Scripts for roblox 
